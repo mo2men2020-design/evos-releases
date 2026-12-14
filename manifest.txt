@@ -1,0 +1,8 @@
+# EVOS release manifest
+version=2026121403
+firmware_size=1382672
+firmware_sha256=a2365481087ed6986ce29d4c251df53fcc2efc13fe693f69c03a8ca9ad3aa9d6
+littlefs_size=4128768
+littlefs_sha256=9fdd7a5e87246437c98afc472c236d96817bdc2d62f74aa4b8147b8b951c3d7d
+notes_en=Updates can now be installed from the Settings page, the cells page shows exactly the number of cells in your pack, and a cell outside the normal range flashes so it is easy to spot. Your readings and your saved settings are not changed by this update.
+notes_ar=بقى ممكن تحدّث الجهاز من صفحة الإعدادات، وصفحة الخلايا بتعرض عدد الخلايا اللي في البطارية بالظبط، وأي خلية برّه النطاق الطبيعي بتعمل وميض عشان تبان بسهولة. التحديث مش بيغيّر قراءاتك ولا إعداداتك المحفوظة.
