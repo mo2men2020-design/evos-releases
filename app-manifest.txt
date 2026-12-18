@@ -1,0 +1,13 @@
+# EVOS app update manifest
+# The app reads this file from the main branch of this repository.
+# Unknown keys are ignored, so this format can grow without breaking old apps.
+# Required: app_versionCode, app_apk_url, app_apk_sha256
+# Notes are one line each, no line breaks.
+schema=1
+app_versionCode=28
+app_versionName=1.9.2
+app_apk_url=https://raw.githubusercontent.com/mo2men2020-design/evos-releases/main/EVOS5PRO-v1.9.2-release.apk
+app_apk_size=10459467
+app_apk_sha256=d750752f13fc35f4dd6df6298895c75e7f42ea438baefc2b8818fe86188ffa8d
+notes_en=The app now updates itself: Settings shows the new version, what changed, and one Install button. The download is checked before it opens, and Android asks you to confirm.
+notes_ar=التطبيق بقى بيحدّث نفسه: صفحة الإعدادات بتقولك فيه نسخة جديدة وإيه اللي اتغير، وزرار تركيب واحد. الملف بيتفحص قبل ما يتفتح، وأندرويد بيطلب منك تأكيد التركيب.
