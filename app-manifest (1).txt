@@ -1,0 +1,10 @@
+# EVOS app update manifest
+# Upload this file and the matching APK to the main branch of evos-releases.
+schema=1
+app_versionCode=31
+app_versionName=1.9.5
+app_apk_url=https://raw.githubusercontent.com/mo2men2020-design/evos-releases/main/EVOS5PRO-v1.9.5-release.apk
+app_apk_size=10251503
+app_apk_sha256=168a4e7c9b59ec41e2c00b5e3f0b194115fa218c3ecfb50d90743deb4bab2a8c
+notes_en=Remote screen: the car over the internet with its own broker account. Live session, relay switches, balancing and current, and the same readings as the local screen.
+notes_ar=شاشة عن بعد: العربية عن طريق الإنترنت بحسابها الخاص. جلسة مباشرة، ومفاتيح الريليهات، والموازنة والتيار، ونفس القراءات اللي في الشاشة المحلية.
