@@ -1,10 +1,10 @@
 # EVOS app update manifest
 # Upload this file and the matching APK to the main branch of evos-releases.
 schema=1
-app_versionCode=31
-app_versionName=1.9.5
-app_apk_url=https://raw.githubusercontent.com/mo2men2020-design/evos-releases/main/EVOS5PRO-v1.9.5-release.apk
-app_apk_size=10251503
-app_apk_sha256=168a4e7c9b59ec41e2c00b5e3f0b194115fa218c3ecfb50d90743deb4bab2a8c
-notes_en=Remote screen: the car over the internet with its own broker account. Live session, relay switches, balancing and current, and the same readings as the local screen.
-notes_ar=شاشة عن بعد: العربية عن طريق الإنترنت بحسابها الخاص. جلسة مباشرة، ومفاتيح الريليهات، والموازنة والتيار، ونفس القراءات اللي في الشاشة المحلية.
+app_versionCode=32
+app_versionName=1.9.6
+app_apk_url=https://raw.githubusercontent.com/mo2men2020-design/evos-releases/main/EVOS5PRO-v1.9.6-release.apk
+app_apk_size=10273963
+app_apk_sha256=a415468c881d1fb53cd0eed550758ecbdfc62a2f89b3042a807b2add53316c1c
+notes_en=The app finds the controller by itself: mDNS discovery before the address scan, a longer probe, and an address you can type in Settings. The connection screen now says what it tried.
+notes_ar=التطبيق بيلاقي الكنترولر لوحده: بحث mDNS قبل فحص العنوان، ومهلة أطول، وعنوان تقدر تكتبه من الإعدادات. وشاشة الاتصال بقت بتقول جرّب إيه.
